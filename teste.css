@@ -1,0 +1,132 @@
+/* Formatação da navbar */
+
+.bg-custom {
+    background: darkblue;
+}
+
+/* Formatação container */
+
+.container {
+    margin-top: 40px;
+}
+
+/* Formatação página Carrinho */
+
+.carrinho {
+  background: #fff;
+  padding: 12px;
+  width: 1000px !important;
+}
+
+.h1-carrinho {
+  font-size: 22px;
+  font-weight: bold;
+  padding: 12px;
+}
+
+.resumo {
+  background: #fff;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  height: 215px;
+}
+
+.h1-resumo {
+  font-size: 22px;
+  font-weight: bold;
+  padding: 8px;
+}
+
+.btn-custom {
+  background: #f17a28 !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+  border-radius: 20px !important;
+  padding: 10px 20px;
+}
+
+.btn-custom:hover {
+  background: orangered !important;
+}
+
+.entrega {
+  background: #fff;
+  padding: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  
+}
+
+.btn-addCart {
+  background: darkblue !important;
+  color: #fff !important;
+  font-weight: bold !important;
+}
+
+.btn-addCart:hover {
+  background: blue !important;
+}
+
+/* MEDIA QUERY PARA TABLETS (768px a 991px) */
+@media (max-width: 991.98px) {
+    .carrinho, .resumo {
+        margin-right: 0 !important;
+        margin-bottom: 20px !important;
+    }
+
+    .h1-carrinho, .h1-resumo {
+        font-size: 1.5rem;
+    }
+
+    .resumo {
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        height: 250px;
+    }
+
+    .resumo button {
+        width: 100%;
+    }
+}
+
+/* MEDIA QUERY PARA CELULARES (até 767px) */
+@media (max-width: 767.98px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .carrinho {
+        width: 100% !important;
+        margin-right: 0 !important;
+    }
+
+    .resumo {
+        width: 100%;
+        margin-right: 0 !important;
+    }
+
+    .carrinho img {
+        width: 80px;
+    }
+
+    .resumo {
+        padding: 15px;
+    }
+
+    .resumo button {
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    .navbar .btn {
+        padding: 6px 10px;
+        font-size: 0.9rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+}
